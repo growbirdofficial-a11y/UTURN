@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pure Himalayan Shilajit Benefits | UturnPower</title>
+  <meta name="description" content="100% Pure Gold-Grade Himalayan Shilajit – 50%+ Fulvic Acid, 85+ Minerals, Lab Tested in USA"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-dark: #b8932e;
+      --nav-dark: #0f0805;
+      --cream: #fdfaf6;
+      --text: #2a1f15;
+      --light: #f8f4ee;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background:var(--cream);
+      color:var(--text);
+      line-height:1.8;
+      overflow-x:hidden;
+    }
+    h1,h2,h3 { font-family: 'Playfair Display', serif; }
+
+    .container { max-width:1350px; margin:0 auto; padding:0 20px; }
+
+    /* NAV - EXACTLY LIKE YOUR SCREENSHOT */
+  /* NAV - FIXED + VISIBLE BROWN BORDER */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #0f0805;
+  padding: 18px 0;
+  z-index: 1000;
+
+  /* Updated to visible premium brown */
+  border-bottom: 2px solid #c57a33 !important; /* Copper brown */
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+    .logo {
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+    .logo img {
+      height:56px;
+      border-radius:10px;
+    }
+    .logo span {
+      color:white;
+      font-size:2rem;
+      font-weight:800;
+      letter-spacing:4px;
+    }
+    .nav-links a {
+      color:white;
+      text-transform:uppercase;
+      font-weight:600;
+      font-size:0.95rem;
+      margin:0 24px;
+      position:relative;
+      text-decoration:none;
+    }
+    .nav-links a::after {
+      content:'';
+      position:absolute;
+      bottom:-12px;
+      left:0;
+      width:0;
+      height:3px;
+      background:var(--gold);
+      transition:all 0.5s ease;
+    }
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width:100%;
+    }
+    .nav-links a.active {
+      color:var(--gold);
+    }
+    .cart-btn {
+      background:var(--gold);
+      color:#000;
+      padding:12px 36px;
+      border-radius:50px;
+      font-weight:700;
+      font-size:1rem;
+      transition:all 0.4s ease;
+    }
+    .cart-btn:hover {
+      transform:scale(1.05);
+      box-shadow:0 10px 30px rgba(212,175,55,0.5);
+    }
+
+    /* HERO - EXACTLY LIKE SCREENSHOT */
+    .hero {
+      height:100vh;
+      min-height:700px;
+      position:relative;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      overflow:hidden;
+    }
+    .hero::before {
+      content:'';
+      position:absolute;
+      inset:0;
+      background:linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.7));
+      z-index:1;
+    }
+    .hero-slides {
+      position:absolute;
+      inset:0;
+    }
+    .hero-slide {
+      position:absolute;
+      inset:0;
+      background-size:cover;
+      background-position:center;
+      opacity:0;
+      transition:opacity 2s ease;
+    }
+    .hero-slide.active { opacity:1; }
+    .hero-content {
+      position:relative;
+      z-index:2;
+      max-width:1000px;
+      padding:0 20px;
+    }
+    .hero .pretitle {
+      font-size:1.3rem;
+      font-weight:500;
+      letter-spacing:6px;
+      text-transform:uppercase;
+      margin-bottom:16px;
+      opacity:0.95;
+    }
+    .hero h1 {
+      font-size:5.2rem;
+      font-weight:800;
+      line-height:1.1;
+      margin:20px 0;
+      letter-spacing:-1px;
+      color:white;
+      text-shadow:0 4px 20px rgba(0,0,0,0.6);
+    }
+    .hero p {
+      font-size:1.35rem;
+      margin:24px auto 44px;
+      max-width:800px;
+      opacity:0.95;
+    }
+    .cta-btn {
+      background:var(--gold);
+      color:black;
+      padding:20px 60px;
+      border-radius:60px;
+      font-size:1.3rem;
+      font-weight:700;
+      display:inline-block;
+      transition:all 0.5s ease;
+      box-shadow:0 15px 40px rgba(0,0,0,0.5);
+    }
+    .cta-btn:hover {
+      transform:translateY(-8px) scale(1.06);
+      box-shadow:0 30px 60px rgba(212,175,55,0.6);
+    }
+
+    /* TRUST BADGES */
+    .trust-badges {
+      padding:36px 0;
+      background:var(--nav-dark);
+      text-align:center;
+      border-bottom:1px solid #eee;
+    }
+    .trust-badges img {
+      height:50px;
+      margin:0 32px;
+      filter:grayscale(100%) opacity(0.7);
+      transition:0.4s;
+    }
+    .trust-badges img:hover { filter:grayscale(0%) opacity(1); }
+
+    /* BENEFITS */
+    .benefits {
+      padding:160px 0 120px;
+      background:linear-gradient(to bottom, #fdfaf6, #f5f0e8);
+    }
+    .section-title {
+      text-align:center;
+      margin-bottom:100px;
+    }
+    .section-title h2 {
+      font-size:3.8rem;
+      color:#1a0f08;
+    }
+    .section-title p {
+      font-size:1.25rem;
+      max-width:700px;
+      margin:20px auto 0;
+      opacity:0.8;
+    }
+    .benefits-grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(340px,1fr));
+      gap:44px;
+      max-width:1300px;
+      margin:0 auto;
+    }
+    .benefit-card {
+      background:white;
+      padding:56px 40px;
+      border-radius:32px;
+      text-align:center;
+      box-shadow:0 20px 60px rgba(0,0,0,0.1);
+      transition:all 0.6s ease;
+      cursor:pointer;
+    }
+    .benefit-card:hover {
+      transform:translateY(-20px);
+      box-shadow:0 40px 90px rgba(212,175,55,0.22);
+    }
+    .benefit-card i {
+      font-size:4rem;
+      color:var(--gold);
+      margin-bottom:28px;
+    }
+    .benefit-card h3 {
+      font-size:1.8rem;
+      margin-bottom:14px;
+      color:#1a0f08;
+    }
+    .benefit-card p {
+      font-size:1.1rem;
+      opacity:0.88;
+    }
+    .study-ref {
+      margin-top:18px;
+      font-size:0.95rem;
+      color:var(--gold);
+      font-weight:600;
+    }
+
+    /* COMPARISON */
+    .comparison {
+      padding:140px 0;
+      background:#0f0805;
+      color:white;
+      text-align:center;
+    }
+    .comparison h2 {
+      font-size:3.6rem;
+      color:var(--gold);
+      margin-bottom:80px;
+    }
+    table {
+      max-width:1000px;
+      margin:0 auto;
+      background:white;
+      color:#333;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 20px 70px rgba(0,0,0,0.4);
+    }
+    th {
+      background:var(--gold);
+      color:black;
+      padding:28px;
+      font-size:1.4rem;
+    }
+    td {
+      padding:26px;
+      font-weight:500;
+    }
+    td:first-child { background:#f8f4ee; text-align:left; font-weight:600; }
+    .yes { color:#27ae60; font-size:1.5rem; font-weight:900; }
+    .no { color:#e74c3c; }
+
+footer {
+            background-color: #1a110d;
+            color: #ccc;
+            padding: 80px 0 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand h4 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .newsletter-input {
+            background: white;
+            border-radius: 30px;
+            display: flex;
+            padding: 5px;
+            margin-top: 15px;
+            max-width: 300px;
+        }
+        
+        .newsletter-input input {
+            border: none;
+            padding: 10px 15px;
+            flex: 1;
+            background: transparent;
+            outline: none;
+        }
+
+        .newsletter-input button {
+            background: var(--primary-green);
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .footer-col h5 {
+            color: white;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.8rem;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .footer-col ul li a:hover {
+            color: var(--accent-gold);
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .nav-links { display: none; } /* Simplified for demo */
+            .hero h1 { font-size: 2.5rem; }
+            .feature-grid { grid-template-columns: 1fr; }
+            .spotlight-wrapper { flex-direction: column; }
+            .dark-grid { grid-template-columns: 1fr; }
+            .steps-container { flex-direction: column; gap: 40px; }
+            .steps-container::before { display: none; }
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+
+    /* TESTIMONIALS */
+    .testimonials {
+      padding:160px 0;
+      background:linear-gradient(to bottom, #f0e6d8, #fdfaf6);
+    }
+    .testimonials h2 {
+      text-align:center;
+      font-size:3.6rem;
+      margin-bottom:80px;
+    }
+    .testimonial-grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(340px,1fr));
+      gap:40px;
+      max-width:1200px;
+      margin:0 auto;
+    }
+    .testimonial-card {
+      background:white;
+      padding:48px 36px;
+      border-radius:28px;
+      box-shadow:0 15px 50px rgba(0,0,0,0.1);
+    }
+    .stars { color:var(--gold); font-size:1.7rem; margin-bottom:16px; }
+    .testimonial-card p { font-style:italic; font-size:1.15rem; line-height:1.8; margin-bottom:24px; }
+    .testimonial-card strong { color:var(--gold-dark); font-weight:600; }
+
+    /* FLOATING BUTTONS - SAME AS SCREENSHOT */
+    .floating-btns {
+      position:fixed;
+      right:24px;
+      bottom:34px;
+      z-index:999;
+      display:flex;
+      flex-direction:column;
+      gap:16px;
+    }
+    .float-btn {
+      width:62px;
+      height:62px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1.9rem;
+      color:white;
+      box-shadow:0 10px 30px rgba(0,0,0,0.5);
+      transition:0.4s;
+    }
+    .float-btn:hover { transform:scale(1.2); }
+    .whatsapp { background:#25D366; }
+    .phone { background:var(--gold); color:black; }
+
+    @media (max-width: 992px) {
+      .hero h1 { font-size:4.2rem; }
+      .hero p { font-size:1.2rem; }
+      .section-title h2, .comparison h2, .testimonials h2 { font-size:3rem; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display:none; }
+      .hero h1 { font-size:3.4rem; }
+      .hero .pretitle { font-size:1.1rem; }
+      .floating-btns { flex-direction:row; bottom:20px; right:20px; gap:14px; }
+      .float-btn { width:56px; height:56px; font-size:1.7rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV - EXACTLY LIKE YOUR DESIGN -->
+  <nav>
+    <div class="nav-container">
+      <div class="logo">
+        <img src="images/logo.png" alt="UturnPower">
+        <span>UturnPower</span>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="product.html">Shop</a>
+        <a href="benifit.html" class="active">Benefits</a>
+        <a href="ourstory.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+        
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1454391304352-2bf4678b1a7a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2400&q=90');"></div>
+      <div class="hero-slide" style="background-image:url('images/travelling-nepal (1).jpg');"></div>
+      <div class="hero-slide" style="background-image:url('images/travelling-nepal.jpg');"></div>
+      <div class="hero-slide" style="background-image:url('images/moi.jpg');"></div>
+      <div class="hero-slide" style="background-image:url('images/io.jpg');"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="pretitle">ANCIENT HIMALAYAN SECRET</div>
+      <h1>Pure Gold-Grade<br>Shilajit Benefits</h1>
+      <p>50%+ Fulvic Acid • 85+ Trace Minerals • Third-Party Lab Tested in USA</p>
+      <a href="#benefits" class="cta-btn">Discover All 12 Benefits</a>
+    </div>
+  </section>
+
+  <!-- TRUST BADGES -->
+  <div class="trust-badges">
+    <img src="https://img.icons8.com/color/96/checked.png" alt="Lab Tested">
+    <img src="https://img.icons8.com/color/96/organic-food.png" alt="Natural">
+    <img src="https://img.icons8.com/color/96/certificate.png" alt="GMP">
+    <img src="https://img.icons8.com/color/96/usa.png" alt="USA Lab">
+  </div>
+
+  <!-- 12 BENEFITS -->
+  <section class="benefits" id="benefits">
+    <div class="container">
+      <div class="section-title">
+        <h2>12 Science-Backed Benefits</h2>
+        <p>Clinically proven. Trusted by thousands of men across India.</p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-bolt-lightning"></i>
+          <h3>Explosive Energy</h3>
+          <p>No crashes. Pure mitochondrial boost</p>
+          <div class="study-ref">→ Clinical Study 2023</div>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-brain"></i>
+          <h3>Laser Focus & Memory</h3>
+          <p>Crosses blood-brain barrier</p>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-dumbbell"></i>
+          <h3>+23.5% Testosterone</h3>
+          <p>90-day trial (PubMed)</p>
+          <div class="study-ref">→ Verified Study</div>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-heart-pulse"></i>
+          <h3>Cellular Anti-Aging</h3>
+          <p>85+ minerals & highest fulvic acid</p>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-shield-halved"></i>
+          <h3>Daily Detox</h3>
+          <p>Chelates heavy metals</p>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-moon"></i>
+          <h3>Deep Sleep</h3>
+          <p>Fall asleep faster, wake refreshed</p>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-fire"></i>
+          <h3>Faster Recovery</h3>
+          <p>Reduces lactic acid</p>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-droplet"></i>
+          <h3>Stronger Immunity</h3>
+          <p>Boosts natural defense</p>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-seedling"></i>
+          <h3>Skin & Hair Glow</h3>
+          <p>Collagen + antioxidants</p>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-weight-scale"></i>
+          <h3>Weight Management</h3>
+          <p>Boosts metabolism</p>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-heart"></i>
+          <h3>Heart Health</h3>
+          <p>Supports circulation</p>
+        </div>
+        <div class="benefit-card" data-tilt>
+          <i class="fa-solid fa-bone"></i>
+          <h3>Bones & Joints</h3>
+          <p>Natural minerals</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="comparison">
+    <div class="container">
+      <h2>Why UturnPower Stands Out</h2>
+      <table>
+        <tr>
+          <th>Feature</th>
+          <th>UturnPower Gold</th>
+          <th>Others</th>
+        </tr>
+        <tr><td>Fulvic Acid Content</td><td class="yes">50%+</td><td class="no"><10%</td></tr>
+        <tr><td>3rd Party Lab Tested (USA)</td><td class="yes">Yes</td><td class="no">Rare</td></tr>
+        <tr><td>Heavy Metals</td><td class="yes">Below Detection</td><td class="no">Often High</td></tr>
+        <tr><td>Source Altitude</td><td class="yes">16,000+ ft</td><td class="no">Low Altitude</td></tr>
+        <tr><td>Trace Minerals</td><td class="yes">85+</td><td class="no"><40</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <h2>Real People, Real Results</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Energy through the roof! No more afternoon crashes."</p>
+          <strong>– Rajesh K., 38</strong>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Testosterone jumped from 340 to 682 in 90 days. Unbelievable!"</p>
+          <strong>– Vikram S., 45</strong>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Feel 10–15 years younger. Best health investment ever."</p>
+          <strong>– Anil M., 51</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOATING BUTTONS -->
+  <div class="floating-btns">
+    <a href="https://wa.me/919999999999" class="float-btn whatsapp" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="tel:+919999999999" class="float-btn phone">
+      <i class="fas fa-phone"></i>
+    </a>
+  </div>
+
+   <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <h4>JOIN THE JOURNEY<br>TO WELLNESS.</h4>
+                    <div class="newsletter-input">
+                        <input type="email" placeholder="Enter your address">
+                        <button>Sign Up</button>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h5>BRAND</h5>
+                    <ul>
+                        <li><a href="ourstory.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="benifit.html">Benefits</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>SHOP</h5>
+                    <ul>
+                        <li><a href="#">Shilajit pure</a></li>
+                        <li><a href="#">Shilajit gold</a></li>
+                        <li><a href="#">Teen patti Kesar</a></li>
+                        <li><a href="#">Ek patti kesar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>TRUST</h5>
+                    <ul>
+                        <li><a href="#">Lab Reports (PDF)</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+  <script>
+    // Hero animations
+    gsap.from(".pretitle", { y:60, opacity:0, duration:1.2 });
+    gsap.from("h1", { y:80, opacity:0, duration:1.4, delay:0.3 });
+    gsap.from(".hero p", { y:60, opacity:0, delay:0.7 });
+    gsap.from(".cta-btn", { scale:0.8, opacity:0, delay:1.1, duration:1, ease:"back.out(1.8)" });
+
+    // Tilt
+    VanillaTilt.init(document.querySelectorAll("[data-tilt]"), { 
+      max: 14, 
+      speed: 500, 
+      glare: true, 
+      "max-glare": 0.4 
+    });
+
+    // Carousel
+    const slides = document.querySelectorAll('.hero-slide');
+    let cur = 0;
+    setInterval(() => {
+      slides[cur].classList.remove('active');
+      cur = (cur + 1) % slides.length;
+      slides[cur].classList.add('active');
+    }, 7000);
+
+    // ScrollTrigger
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.utils.toArray('section > .container, .comparison, .testimonials > .container').forEach(el => {
+      gsap.from(el.children, { y:60, opacity:0, duration:1.2, stagger:0.2, scrollTrigger: { trigger: el, start: "top 80%" }});
+    });
+  </script>
+</body>
+</html>

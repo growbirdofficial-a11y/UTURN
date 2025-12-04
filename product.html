@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>UturnPower® – Pure Himalayan Shilajit Resin & Capsules</title>
+  <meta name="description" content="75%+ Fulvic Acid • +25% Testosterone • Lab Tested (USA+India) • Sourced from 18,000ft • 90-Day Guarantee"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+  <style>
+    :root {
+      --dark: #2a1b12;
+      --gold: #c5a059;
+      --cream: #f9f7f2;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--dark); }
+    h1,h2,h3,h4,h5,h6 { font-family: 'Playfair Display', serif; }
+
+    /* Navigation */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; background: rgba(26,17,13,0.97);
+      backdrop-filter: blur(15px); z-index: 1000; padding: 18px 0; border-bottom: 1px solid rgba(197,160,89,0.2);
+    }
+    .container { max-width: 1400px; margin: 0 auto; padding: 0 20px; }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; }
+    .logo span { color: white; font-weight: 700; font-size: 1.6rem; letter-spacing: 3px; }
+    .nav-links a { color: white; font-weight: 500; font-size: 0.95rem; letter-spacing: 1px; position: relative; }
+    .nav-links a::after { content: ''; position: absolute; bottom: -6px; left: 0; width: 0; height: 1.5px; background: var(--gold); transition: 0.3s; }
+    .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+    /* Hero */
+    .hero-bg {
+      background: linear-gradient(to bottom, rgba(28,22,16,0.90), rgba(28,22,16,0.80)),
+                  url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover;
+    }
+
+    /* Minimal Product Cards */
+    .product-card {
+      background: white; border-radius: 20px; overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08); transition: all 0.4s ease;
+    }
+    .product-card:hover { transform: translateY(-12px); box-shadow: 0 25px 60px rgba(0,0,0,0.16); }
+    .product-card img { height: 340px; object-fit: cover; transition: transform 0.5s; }
+    .product-card:hover img { transform: scale(1.05); }
+    .best-value { border: 2px solid #d97706; }
+    .best-badge {
+      position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+      background: #dc2626; color: white; padding: 8px 28px; border-radius: 30px;
+      font-size: 13px; font-weight: 800; box-shadow: 0 8px 20px rgba(220,38,38,0.4);
+    }
+
+    /* Footer Styling */
+    footer { background: #1a110d; color: #ccc; padding: 80px 0 40px; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 50px; }
+    .footer-col h4 { font-size: 2rem; color: white; margin-bottom: 20px; line-height: 1.2; }
+    .footer-col h5 { color: white; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 20px; font-size: 0.9rem; }
+    .footer-col ul li { margin-bottom: 12px; }
+    .footer-col ul li a { color: #ccc; transition: color 0.3s; }
+    .footer-col ul li a:hover { color: var(--gold); }
+    .newsletter-input {
+      background: white; border-radius: 30px; display: flex; overflow: hidden; max-width: 320px; margin-top: 20px;
+    }
+    .newsletter-input input {
+      flex: 1; padding: 14px 20px; border: none; outline: none; font-size: 15px;
+    }
+    .newsletter-input button {
+      background: #3e4a36; color: white; padding: 0 24px; border: none; font-weight: 600; cursor: pointer;
+    }
+    @media (max-width: 768px) {
+      .footer-grid { grid-template-columns: 1fr; text-align: center; }
+      .newsletter-input { margin: 20px auto; }
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container nav-container">
+      <div class="logo flex items-center gap-3">
+        <img src="images/logo.png" alt="UturnPower" class="h-12">
+        <span>UturnPower</span>
+      </div>
+      <div class="nav-links flex gap-10">
+        <a href="#" class="active">Home</a>
+        <a href="product.html">Shop</a>
+        <a href="benifit.html">Benefits</a>
+        <a href="ourstory.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative h-screen flex items-center justify-center text-center hero-bg">
+    <div class="absolute inset-0 bg-black/40"></div>
+    <div class="relative z-10 max-w-5xl px-6">
+      <p class="text-amber-300 text-lg font-semibold tracking-widest mb-4 uppercase">Sourced at 18,000ft • Ethical & Sustainable</p>
+      <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+        Reclaim Your<br><span class="text-amber-300">Ancient Strength</span>
+      </h1>
+      <p class="text-xl md:text-2xl text-gray-100 mb-10 max-w-3xl mx-auto">
+        75%+ Fulvic Acid • Clinically Proven • +25% Testosterone Boost • Dual Lab Tested
+      </p>
+      <div class="flex flex-col sm:flex-row gap-5 justify-center">
+        <a href="#products" class="bg-gradient-to-r from-amber-600 to-amber-700 text-white px-12 py-5 rounded-full font-bold text-lg shadow-xl hover:shadow-2xl transition">Claim 25% OFF Now</a>
+        <a href="#science" class="border-2 border-amber-300 text-amber-300 px-12 py-5 rounded-full font-bold hover:bg-amber-300 hover:text-black transition">View Lab Reports</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="py-16 bg-white">
+    <div class="container grid grid-cols-2 md:grid-cols-5 gap-8 text-center">
+      <div><i class="fas fa-mountain text-4xl text-amber-700 mb-2"></i><p class="font-medium">18,000ft Source</p></div>
+      <div><i class="fas fa-dna text-4xl text-amber-700 mb-2"></i><p class="font-medium">75%+ Fulvic Acid</p></div>
+      <div><i class="fas fa-vial text-4xl text-amber-700 mb-2"></i><p class="font-medium">Dual Lab Tested</p></div>
+      <div><i class="fas fa-shield-alt text-4xl text-amber-700 mb-2"></i><p class="font-medium">90-Day Guarantee</p></div>
+      <div><i class="fas fa-leaf text-4xl text-amber-700 mb-2"></i><p class="font-medium">Ethical & Vegan</p></div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-20 bg-white">
+    <div class="container text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-12">Choose Your Ritual</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+        <div class="product-card relative">
+          <img src="images/pure.png" alt="Shilajit Pure" class="w-full">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Shilajit Pure</h3>
+            <p class="text-gray-600 mb-4 text-sm">30g Jar • 60+ Day Supply • Hand-Purified</p>
+            <div class="flex items-center justify-center gap-3 mb-6">
+              <span class="text-4xl font-bold text-amber-700">₹3,999</span>
+              <span class="text-xl text-gray-400 line-through">₹6,499</span>
+            </div>
+            <button onclick="openProduct('resin-elixir')" class="w-full py-4 bg-gradient-to-r from-amber-600 to-amber-700 text-white rounded-xl font-semibold text-lg hover:from-amber-700 hover:to-amber-800 transition">
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card relative best-value">
+          <div class="best-badge">BEST VALUE</div>
+          <img src="images/gold.png" alt="Shilajit Gold" class="w-full">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Shilajit Gold</h3>
+            <p class="text-gray-600 mb-4 text-sm">100g + 30g Free • Free Golden Spoon</p>
+            <div class="flex items-center justify-center gap-3 mb-6">
+              <span class="text-4xl font-bold text-amber-700">₹9,999</span>
+              <span class="text-xl text-gray-400 line-through">₹19,999</span>
+            </div>
+            <button onclick="openProduct('ultimate-vault')" class="w-full py-4 bg-gradient-to-r from-red-600 to-red-700 text-white rounded-xl font-semibold text-lg transition">
+              Grab This Deal
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card relative">
+          <img src="images/kesar.png" alt="Capsules" class="w-full">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">1 Patti Shilajit</h3>
+            <p class="text-gray-600 mb-4 text-sm">90 Capsules • 500mg Pure Extract</p>
+            <div class="flex items-center justify-center gap-3 mb-6">
+              <span class="text-4xl font-bold text-amber-700">₹2,499</span>
+              <span class="text-xl text-gray-400 line-through">₹3,999</span>
+            </div>
+            <button onclick="openProduct('capsules')" class="w-full py-4 bg-gradient-to-r from-amber-600 to-amber-700 text-white rounded-xl font-semibold text-lg hover:from-amber-700 hover:to-amber-800 transition">
+              View Details
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Science, Reviews, CTA -->
+  <section id="science" class="py-20 bg-[#f9f7f2]">
+    <div class="container text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-12">Science Meets Ancient Tradition</h2>
+      <div class="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto px-6">
+        <div class="space-y-6 text-left">
+          <div class="bg-white p-6 rounded-xl shadow"><h3 class="text-xl font-bold mb-2">Heavy Metals: Zero</h3><p class="text-gray-600">USA & India lab certified</p></div>
+          <div class="bg-white p-6 rounded-xl shadow"><h3 class="text-xl font-bold mb-2">75%+ Fulvic Acid</h3><p class="text-gray-600">Highest bioavailability</p></div>
+          <div class="bg-white p-6 rounded-xl shadow"><h3 class="text-xl font-bold mb-2">Microbial Free</h3><p class="text-gray-600">Sterile processing</p></div>
+        </div>
+        <div><img src="images\uty.png" alt="Lab" class="rounded-xl shadow-xl w-full"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-white">
+    <div class="container text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-12">Real Transformations</h2>
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto px-6">
+        <div class="bg-amber-50 p-8 rounded-xl"><p class="italic text-gray-700 mb-4">"Energy like my 20s again!"</p><p class="font-bold text-amber-700">— Raj K., Mumbai</p></div>
+        <div class="bg-amber-50 p-8 rounded-xl"><p class="italic text-gray-700 mb-4">"Lab-tested purity gave me full confidence"</p><p class="font-bold text-amber-700">— Priya S., Delhi</p></div>
+        <div class="bg-amber-50 p-8 rounded-xl"><p class="italic text-gray-700 mb-4">"From fatigue to fire – ethical sourcing seals the deal"</p><p class="font-bold text-amber-700">— Arjun M., Bangalore</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 text-center bg-gradient-to-r from-amber-800 to-amber-900">
+    <div class="container">
+      <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Ready to Ignite Your Power?</h2>
+      <a href="#products" class="inline-block bg-white text-amber-900 px-14 py-5 rounded-full font-bold text-xl hover:bg-amber-50 transition shadow-xl">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Footer – तुम्हारा वाला exactly वैसा ही -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <h4>JOIN THE JOURNEY<br>TO WELLNESS.</h4>
+          <div class="newsletter-input">
+            <input type="email" placeholder="Enter your address">
+            <button>Sign Up</button>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>BRAND</h5>
+          <ul>
+            <li><a href="ourstory.html">Our Story</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="benifit.html">Benefits</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>SHOP</h5>
+          <ul>
+            <li><a href="#">Shilajit pure</a></li>
+            <li><a href="#">Shilajit gold</a></li>
+            <li><a href="#">Teen patti Kesar</a></li>
+            <li><a href="#">Ek patti kesar</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>TRUST</h5>
+          <ul>
+            <li><a href="#">Lab Reports (PDF)</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919999999999" class="fixed bottom-6 right-6 bg-emerald-600 hover:bg-emerald-700 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl z-50 transition transform hover:scale-110">
+    <i class="fab fa-whatsapp text-3xl"></i>
+  </a>
+
+  <script>
+    function openProduct(id) {
+      window.location.href = `add.html?id=${id}`;
+    }
+  </script>
+</body>
+</html>

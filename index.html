@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UturnPower - Pure Himalayan Shilajit Resin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <script src="https://cdn.tailwindcss.com"></script>
+     <!-- AOS Animation Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-dark: #2a1b12;
+            --primary-green: #3e4a36;
+            --accent-gold: #c5a059;
+            --text-light: #f4f4f4;
+            --text-dark: #2a1b12;
+            --bg-light: #ffffff;
+            --bg-cream: #f9f7f2;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        .script-font { font-family: 'Dancing Script', cursive; color: var(--accent-gold); font-size: 1.5rem; }
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        ul { list-style: none; }
+
+        .logo-img { height: 36px; width: auto; }
+        .logo {
+            font-weight: 700;
+            font-size: 1.3rem;
+            letter-spacing: 2px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 14px 36px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+        .btn-primary {
+            background-color: var(--primary-green);
+            color: white;
+        }
+        .btn-primary:hover { background-color: #2e3828; }
+
+        /* Navigation */
+        nav {
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            z-index: 10;
+            padding: 25px 0;
+            color: white;
+        }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .nav-links {
+            display: flex;
+            gap: 34px;
+            font-size: 0.82rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            min-height: 892px;
+            background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.25)), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2070&auto=format&fit=crop') center/cover no-repeat;
+            position: relative;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        .hero-content {
+            max-width: 620px;
+            margin-left: 10%;
+        }
+        .hero h1 {
+            font-size: 3.8rem;
+            line-height: 1.1;
+            margin-bottom: 22px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 700;
+        }
+        .hero p {
+            font-size: 1.15rem;
+            margin-bottom: 34px;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+        .trust-badges {
+            margin-top: 32px;
+            font-size: 0.95rem;
+            
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        /* === NEW PREMIUM MOUNTAIN WAVE (Exact Apex Origin Style) === */
+        .hero-wave {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 220px;
+            pointer-events: none;
+            overflow: hidden;
+            line-height: 0;
+        }
+        .hero-wave svg {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 240px;
+        }
+        /* --- FEATURES SECTION --- */
+        .features {
+            padding: 80px 0;
+            text-align: center;
+            background: white;
+        }
+
+        .features h2 {
+            font-size: 2rem;
+            margin-bottom: 60px;
+            color: var(--primary-dark);
+            text-transform: uppercase;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .feature-item img {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 20px;
+            /* Using filter to make icons goldish */
+            filter: sepia(1) hue-rotate(10deg) saturate(3); 
+        }
+
+        .feature-item h3 {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        .feature-item p {
+            font-size: 0.9rem;
+            color: #666;
+            padding: 0 20px;
+        }
+
+        /* --- SPOTLIGHT SECTION (Spoon Image) --- */
+        .spotlight {
+            padding: 80px 0;
+            background: linear-gradient(to right, #ffffff, #f9f7f2);
+        }
+        
+        .spotlight-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .spotlight-img {
+            flex: 1;
+            position: relative;
+        }
+        
+        .spotlight-img img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .spotlight-text {
+            flex: 1;
+        }
+
+        .spotlight-text h2 {
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            margin: 10px 0 20px;
+            line-height: 1.2;
+        }
+
+        .link-underline {
+            margin-top: 20px;
+            display: inline-block;
+            border-bottom: 1px solid var(--text-dark);
+            padding-bottom: 2px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* --- DARK GRID SECTION --- */
+        .dark-section {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 0;
+        }
+
+        .dark-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .dark-content {
+            padding: 43px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .dark-content h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        
+        .dark-content p {
+            opacity: 0.8;
+            font-size: 1rem;
+            max-width: 400px;
+        }
+
+         .dark-content .meta{
+    margin: 0;
+    font-size: .95rem;
+    opacity: .95;
+  }
+
+        .dark-image {
+            height: 450px;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .img-runner { background-image: url('https://i.ibb.co/gZN7NL2W/Whats-App-Image-2025-12-02-at-12-44-34-PM.jpg'); }
+        .img-water { background-image: url('https://i.ibb.co/chwhwHJT/Chat-GPT-Image-Dec-2-2025-12-23-33-PM.png'); }
+
+        /* --- RITUAL / STEPS SECTION --- */
+        /* ——— PREMIUM DAILY RITUAL SECTION ——— */
+.ritual {
+    padding: 140px 0;
+    background: linear-gradient(to bottom, #ffffff 0%, #fdfaf5 100%);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ——— ULTRA MINIMAL & AESTHETIC RITUAL ——— */
+.ritual-minimal {
+    padding: 160px 0;
+    background: var(--bg-cream);
+    text-align: center;
+}
+
+.ritual-title h2 {
+    font-size: 3.6rem;
+    margin-top: 12px;
+    color: var(--primary-dark);
+    letter-spacing: 0.5px;
+}
+
+.ritual-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 120px;
+    flex-wrap: wrap;
+    gap: 40px;
+    position: relative;
+}
+
+.ritual-step {
+    flex: 1;
+    min-width: 280px;
+    position: relative;
+}
+
+.step-circle {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(42,27,18,0.12);
+    transition: all 0.6s ease;
+}
+
+.step-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1s ease;
+}
+
+.step-circle:hover img {
+    transform: scale(1.1);
+}
+
+.step-num {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 4.5rem;
+    font-weight: 700;
+    font-family: 'Playfair Display', serif;
+    color: rgba(255,255,255,0.9);
+    text-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Subtle golden overlay on hover */
+.step-circle::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(197,160,89,0.15) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    border-radius: 50%;
+}
+
+.step-circle:hover::after {
+    opacity: 1;
+}
+
+.step-text {
+    margin-top: 32px;
+}
+
+.step-text h4 {
+    font-size: 1.6rem;
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.step-text p {
+    font-size: 1.05rem;
+    color: #666;
+    max-width: 260px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+/* Delicate flowing connector lines */
+.flow-line {
+    flex: 1;
+    height: 1.5px;
+    background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+    opacity: 0.4;
+    max-width: 120px;
+}
+
+
+
+/* Mobile: vertical flow */
+@media (max-width: 868px) {
+    .ritual-flow {
+        flex-direction: column;
+        gap: 80px;
+        margin-top: 100px;
+    }
+    .flow-line {
+        width: 2px;
+        height: 80px;
+        background: linear-gradient(0deg, transparent, var(--accent-gold), transparent);
+    }
+    .step-circle {
+        width: 190px;
+        height: 190px;
+    }
+    .step-num {
+        font-size: 4rem;
+    }
+    .ritual-title h2 {
+        font-size: 3rem;
+    }
+}
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #1a110d;
+            color: #ccc;
+            padding: 80px 0 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand h4 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .newsletter-input {
+            background: white;
+            border-radius: 30px;
+            display: flex;
+            padding: 5px;
+            margin-top: 15px;
+            max-width: 300px;
+        }
+        
+        .newsletter-input input {
+            border: none;
+            padding: 10px 15px;
+            flex: 1;
+            background: transparent;
+            outline: none;
+        }
+
+        .newsletter-input button {
+            background: var(--primary-green);
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .footer-col h5 {
+            color: white;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.8rem;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .footer-col ul li a:hover {
+            color: var(--accent-gold);
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .nav-links { display: none; } /* Simplified for demo */
+            .hero h1 { font-size: 2.5rem; }
+            .feature-grid { grid-template-columns: 1fr; }
+            .spotlight-wrapper { flex-direction: column; }
+            .dark-grid { grid-template-columns: 1fr; }
+            .steps-container { flex-direction: column; gap: 40px; }
+            .steps-container::before { display: none; }
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Rest of your existing styles (features, spotlight, etc.) remain unchanged */
+        /* ... [all your existing CSS below stays exactly the same] ... */
+
+        .features { padding: 100px 0; background: white; text-align: center; }
+        .features h2 { font-size: 2.2rem; margin-bottom: 70px; text-transform: uppercase; letter-spacing: 1px; }
+        .feature-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 50px; }
+        .feature-item h3 { font-size: 1.1rem; margin: 16px 0 12px; letter-spacing: 1px; font-weight: 700; }
+        .feature-item p { font-size: 0.95rem; color: #555; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.6rem; }
+            .hero-content { margin-left: 6%; }
+            .feature-grid { grid-template-columns: 1fr; }
+            .nav-links { gap: 20px; font-size: 0.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="UturnPower Logo" class="logo-img">
+                UturnPower
+            </div>
+            <ul class="nav-links">
+                <li><a href="product.html">Shop</a></li>
+                <li><a href="benifit.html">Benefits</a></li>
+                <li><a href="ourstory.html">Our Story</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Ancient Himalayan Wisdom.<br>Modern Potency.</h1>
+                <p>The purest Shilajit resin, ethically harvested from the heart of the mountains. Restore your primal energy.</p>
+                
+                <div class="trust-badges">
+                    <span>✓ 85+ Trace Minerals</span>
+                    <span>|</span>
+                    <span>✓ Lab Verified Pure</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- NEW PREMIUM MULTI-LAYER WAVE (Apex Origin Style) -->
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Deep shadow layer (closest to mountains) -->
+                <path fill="#111" opacity="0.9"
+                      d="M0,96L48,112C96,128,192,160,288,165C384,170,480,149,576,133C672,117,768,107,864,122C960,137,1056,176,1152,176C1248,176,1344,138,1392,117L1440,96L1440,320L0,320Z"/>
+                <!-- Mid misty layer -->
+                <path fill="#222" opacity="0.7"
+                      d="M0,160L60,180C120,200,240,240,360,229C480,218,600,156,720,139C840,122,960,149,1080,176C1200,203,1320,229,1380,240L1440,251L1440,320L0,320Z"/>
+                <!-- Soft white top layer (perfect blend into page) -->
+                <path fill="#ffffff"
+                      d="M0,192L48,208C96,224,192,256,288,245C384,234,480,181,576,160C672,139,768,149,864,176C960,203,1056,245,1152,245C1248,245,1344,203,1392,181L1440,160L1440,320L0,320Z"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Rest of your sections (unchanged) -->
+    <section class="features container">
+        <h2>Why the world seeks our Shilajit.</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/3050/3050307.png" alt="Mountain">
+                <h3>HIGH-ALTITUDE SOURCED.</h3>
+                <p>Harvested above 16,000ft where the air is pristine and minerals are most potent.</p>
+            </div>
+            <div class="feature-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/3209/3209955.png" alt="Purity">
+                <h3>GOLD GRADE PURITY.</h3>
+                <p>Rigorously purified using traditional Ayurvedic methods, validated by modern science.</p>
+            </div>
+            <div class="feature-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/2964/2964514.png" alt="Power">
+                <h3>BIOAVAILABLE POWER.</h3>
+                <p>Rich in Fulvic Acid for maximum absorption and cellular energy restoration.</p>
+            </div>
+        </div>
+    </section>
+
+    
+<section class="spotlight">
+        <div class="container spotlight-wrapper">
+            <div class="spotlight-img">
+                <img src="images/shilajit.jpg" alt="Shilajit Resin on Spoon">
+            </div>
+            <div class="spotlight-text">
+                <div class="script-font">The Daily Ritual</div>
+                <h2>MORE THAN A SUPPLEMENT.<br>A FORCE OF NATURE.</h2>
+                <p>Our premium resin isn't just a product; it's Earth's localized energy, compressed over centuries. Just a pea-sized amount daily unlocks clarity, stamina, and balance.</p>
+                <a href="#" class="link-underline">Explore the Science Behind the Resin</a>
+            </div>
+        </div>
+    </section>
+
+    <div id="whatsappLead" class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-2">
+    <!-- Collapsed Button -->
+    <button id="waToggle" class="bg-green-600 text-white p-4 rounded-full shadow-lg hover:bg-green-700 transition-all">
+        <i class="fab fa-whatsapp fa-lg"></i>
+    </button>
+
+    <!-- Expanded Form -->
+    <div id="waForm" class="hidden flex flex-col gap-2 bg-white p-4 rounded-xl shadow-xl w-72">
+        <h4 class="font-bold text-lg text-gray-800">Get a Callback</h4>
+        <input id="waPhone" type="tel" placeholder="Your Phone No." required
+               class="border border-gray-300 rounded-full px-4 py-2 w-full focus:outline-none focus:ring-2 focus:ring-amber-500"/>
+        <button onclick="sendFloatingLead()" class="bg-green-600 text-white rounded-full py-2 font-semibold hover:bg-green-700 transition-all">Send</button>
+        <small class="text-gray-500 text-xs">We respect your privacy</small>
+    </div>
+</div>
+
+    <!-- Benefits Section - With Proper Icons -->
+ <section id="benefits" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-5xl md:text-6xl font-bold mb-6 text-[#2a1b12]">Why Men & Women Choose UturnPower</h2>
+      <p class="text-xl text-gray-600 mb-16 max-w-3xl mx-auto">Ancient wisdom meets modern validation — feel the difference in weeks</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div class="fade-in-up">
+          <div class="text-7xl text-amber-700 mb-6"><i class="fas fa-fire"></i></div>
+          <h3 class="text-2xl font-bold mb-4 text-[#2a1b12]">Energy Surge</h3>
+          <p class="text-gray-600">Sustained vitality without crashes — fulvic acid supercharges mitochondria</p>
+        </div>
+        <div class="fade-in-up">
+          <div class="text-7xl text-amber-700 mb-6"><i class="fas fa-brain"></i></div>
+          <h3 class="text-2xl font-bold mb-4 text-[#2a1b12]">Cognitive Edge</h3>
+          <p class="text-gray-600">85+ trace minerals nourish brain health — sharper focus & memory</p>
+        </div>
+        <div class="fade-in-up">
+          <div class="text-7xl text-amber-700 mb-6"><i class="fas fa-dumbbell"></i></div>
+          <h3 class="text-2xl font-bold mb-4 text-[#2a1b12]">Testosterone Boost</h3>
+          <p class="text-gray-600">Clinically proven +25% increase — strength, stamina & recovery</p>
+        </div>
+        <div class="fade-in-up">
+          <div class="text-7xl text-amber-700 mb-6"><i class="fas fa-shield-virus"></i></div>
+          <h3 class="text-2xl font-bold mb-4 text-[#2a1b12]">Immunity Armor</h3>
+          <p class="text-gray-600">Ionic minerals support detox & anti-aging from within</p>
+        </div>
+        <div class="fade-in-up">
+          <div class="text-7xl text-amber-700 mb-6"><i class="fas fa-heartbeat"></i></div>
+          <h3 class="text-2xl font-bold mb-4 text-[#2a1b12]">Hormone Harmony</h3>
+          <p class="text-gray-600">Balance for men & women — fertility, mood & wellness</p>
+        </div>
+        <div class="fade-in-up">
+          <div class="text-7xl text-amber-700 mb-6"><i class="fas fa-running"></i></div>
+          <h3 class="text-2xl font-bold mb-4 text-[#2a1b12]">Faster Recovery</h3>
+          <p class="text-gray-600">Reduce inflammation & fatigue — ideal for active lifestyles</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <section class="dark-section">
+        <div class="dark-grid">
+            <div class="dark-content">
+                  <h3>Relieves Joint Pain</h3>
+    <p class="meta">Less stiffness · Better movement</p>
+    <h3>Strengthens Bones</h3>
+    <p class="meta">Higher density · More stability</p>
+    <h3>Improves Brain Function</h3>
+    <p class="meta">Sharper focus · Better memory</p>
+     <h3>Supports Heart Health</h3>
+    <p class="meta">Smooth circulation · Stronger heart</p>
+            </div>
+            <div class="dark-image img-runner"></div>
+
+            <div class="dark-image img-water"></div>
+            <div class="dark-content">
+    <h3>Boosts Focus & Learning</h3>
+    <p class="meta">Sharper attention · Better memory</p>
+
+    <h3>Supports Healthy Growth</h3>
+    <p class="meta">Stronger bones · Better stamina</p>
+
+    <h3>Enhances Immunity</h3>
+    <p class="meta">Fewer infections · Improved strength</p>
+
+    <h3>Improves Energy Levels</h3>
+    <p class="meta">More activeness · Reduced fatigue</p>
+
+        </div>
+    </section>
+
+
+
+    <!-- LUXURY DAILY RITUAL SECTION -->
+<!-- MINIMAL LUXURY RITUAL SECTION -->
+<section class="ritual-minimal">
+    <div class="container">
+        <div class="ritual-title">
+            <span class="script-font">Daily Ritual</span>
+            <h2>Your Daily Ascension</h2>
+        </div>
+
+        <div class="ritual-flow">
+            <div class="ritual-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="step-circle">
+                    <span class="step-num">1</span>
+                    <img src="https://i.ibb.co/60pBz8zZ/Whats-App-Image-2025-12-02-at-1-00-27-PM.jpg" alt="Measure">
+                </div>
+                <div class="step-text">
+                    <h4>Measure</h4>
+                    <p>Use the spoon to take a pea-sized amount of Shilajit (approximately 100–150 mg).</p>
+                </div>
+            </div>
+
+            <div class="flow-line"></div>
+
+            <div class="ritual-step" data-aos="fade-up" data-aos-delay="400">
+                <div class="step-circle">
+                    <span class="step-num">2</span>
+                    <img src="https://i.ibb.co/Gy2fjS2/Whats-App-Image-2025-12-02-at-1-02-30-PM.jpg" alt="Dissolve">
+                </div>
+                <div class="step-text">
+                    <h4>Dissolve</h4>
+                    <p>Place it in warm water, milk, or tea and stir gently until it turns into another colour. </p>
+                </div>
+            </div>
+
+            <div class="flow-line"></div>
+
+            <div class="ritual-step" data-aos="fade-up" data-aos-delay="700">
+                <div class="step-circle">
+                    <span class="step-num">3</span>
+                    <img src="https://i.ibb.co/kszn75dq/Gemini-Generated-Image-zf5kdizf5kdizf5k.png" alt="Ascend">
+                </div>
+                <div class="step-text">
+                    <h4>Ascend</h4>
+                    <p>Drink on an empty stomach in the morning. Pause and feel the surge of energy, clarity, and vitality.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <h4>JOIN THE JOURNEY<br>TO WELLNESS.</h4>
+                    <div class="newsletter-input">
+                        <input type="email" placeholder="Enter your address">
+                        <button>Sign Up</button>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h5>BRAND</h5>
+                    <ul>
+                        <li><a href="ourstory.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="benifit.html">Benefits</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>SHOP</h5>
+                    <ul>
+                        <li><a href="#">Shilajit pure</a></li>
+                        <li><a href="#">Shilajit gold</a></li>
+                        <li><a href="#">Teen patti Kesar</a></li>
+                        <li><a href="#">Ek patti kesar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>TRUST</h5>
+                    <ul>
+                        <li><a href="#">Lab Reports (PDF)</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    const waToggle = document.getElementById('waToggle');
+    const waForm = document.getElementById('waForm');
+
+    waToggle.addEventListener('click', () => {
+        waForm.classList.toggle('hidden');
+        waForm.classList.toggle('flex');
+    });
+
+    function sendFloatingLead() {
+        const phone = document.getElementById('waPhone').value.trim();
+        if(!phone) return alert('Please enter your phone number!');
+        const userAgent = navigator.userAgent;
+        const platform = navigator.platform;
+        const screenSize = `${window.screen.width}x${window.screen.height}`;
+        const myWhatsAppNumber = '919876543210'; // Replace with your WhatsApp number
+        const message = `📩 New Lead!\nPhone: ${phone}\nDevice: ${platform}\nBrowser: ${userAgent}\nScreen: ${screenSize}`;
+        const waLink = `https://wa.me/${myWhatsAppNumber}?text=${encodeURIComponent(message)}`;
+        window.open(waLink, '_blank');
+        waForm.classList.add('hidden');
+        waForm.classList.remove('flex');
+        document.getElementById('waPhone').value = '';
+    }
+
+    function sendHeroLead() {
+        const phone = document.getElementById('heroPhone').value.trim();
+        if(!phone) return alert('Please enter your phone number!');
+        const userAgent = navigator.userAgent;
+        const platform = navigator.platform;
+        const screenSize = `${window.screen.width}x${window.screen.height}`;
+        const myWhatsAppNumber = '919876543210'; // Replace with your WhatsApp number
+        const message = `📩 Hero Lead!\nPhone: ${phone}\nDevice: ${platform}\nBrowser: ${userAgent}\nScreen: ${screenSize}`;
+        const waLink = `https://wa.me/${myWhatsAppNumber}?text=${encodeURIComponent(message)}`;
+        window.open(waLink, '_blank');
+        document.getElementById('heroPhone').value = '';
+    }
+</script>
+
+<script>
+  AOS.init({
+    duration: 1000,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 100
+  });
+</script>
+
+
+</body>
+</html>

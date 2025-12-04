@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Contact UturnPower®</title>
+    <meta name="description" content="Get in touch with UturnPower for support and inquiries about Authentic Himalayan Shilajit Resin & Capsules."/>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+
+    <style>
+        :root {
+            /* New Earthy Color Palette */
+            --primary-dark: #2a1b12; /* Deep Earth Brown */
+            --primary-green: #3e4a36; /* Olive Green */
+            --accent-gold: #c5a059; /* Rich Gold */
+            --text-light: #f4f4f4;
+            --text-dark: #2a1b12;
+            --bg-light: #ffffff;
+            --bg-cream: #f9f7f2;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-cream); /* Using light background */
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        h1, h2, h3 { 
+            font-family: 'Crimson Text', serif; 
+            color: var(--primary-dark);
+        }
+        /* Override default body color for dark text */
+        .text-white { color: var(--text-dark) !important; }
+        .text-gray-400 { color: #525252; }
+        .text-gray-300 { color: #404040; }
+        
+         nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background: rgba(26,17,13,0.97);
+            backdrop-filter: blur(15px);
+            z-index: 1000;
+            padding: 20px 0;
+        }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .logo img {
+            height: 52px;
+            width: auto;
+            filter: drop-shadow(0 3px 12px rgba(0,0,0,0.6));
+        }
+        .logo span {
+            color: white;
+            font-weight: 700;
+            font-size: 1.7rem;
+            letter-spacing: 3.5px;
+        }
+        .nav-links { display: flex; gap: 45px; }
+        .nav-links a {
+            color: white;
+            text-transform: uppercase;
+            font-weight: 500;
+            font-size: 0.9rem;
+            letter-spacing: 1.3px;
+            position: relative;
+            text-decoration: none;
+        }
+        .nav-links a::after {
+            content: ''; position: absolute; bottom: -8px; left: 0; width: 0; height: 2px;
+            background: var(--accent-gold); transition: var(--transition);
+        }
+        .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+        .nav-links a.active { color: var(--accent-gold); }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent-gold) 0%, #b38b4d 100%);
+            color: var(--text-light); /* Light text on primary button */
+            font-weight: 600;
+            border: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(197, 160, 89, 0.5);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(197, 160, 89, 0.7);
+        }
+        /* Custom styles for the Contact Form inputs */
+        .contact-input {
+            background-color: var(--bg-light); 
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            color: var(--text-dark);
+            padding: 0.75rem 1rem;
+            border-radius: 0.5rem;
+            transition: border-color 0.3s ease;
+        }
+        .contact-input:focus {
+            border-color: var(--accent-gold);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.3);
+        }
+        /* Custom classes for the new palette */
+        .bg-primary-dark { background-color: var(--primary-dark); }
+        .text-accent-gold { color: var(--accent-gold); }
+        .bg-primary-green-dark { background-color: var(--primary-green); }
+         footer {
+            background-color: #1a110d;
+            color: #ccc;
+            padding: 80px 0 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand h4 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .newsletter-input {
+            background: white;
+            border-radius: 30px;
+            display: flex;
+            padding: 5px;
+            margin-top: 15px;
+            max-width: 300px;
+        }
+        
+        .newsletter-input input {
+            border: none;
+            padding: 10px 15px;
+            flex: 1;
+            background: transparent;
+            outline: none;
+        }
+
+        .newsletter-input button {
+            background: var(--primary-green);
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .footer-col h5 {
+            color: white;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.8rem;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .footer-col ul li a:hover {
+            color: var(--accent-gold);
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .nav-links { display: none; } /* Simplified for demo */
+            .hero h1 { font-size: 2.5rem; }
+            .feature-grid { grid-template-columns: 1fr; }
+            .spotlight-wrapper { flex-direction: column; }
+            .dark-grid { grid-template-columns: 1fr; }
+            .steps-container { flex-direction: column; gap: 40px; }
+            .steps-container::before { display: none; }
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body class="min-h-screen overflow-x-hidden">
+
+    <header class="sticky top-0 z-50 bg-bg-cream/95 backdrop-blur-sm border-b border-primary-dark/10">
+        <nav>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="UturnPower Shilajit">
+                <span>UturnPower</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="product.html">Shop</a>
+                <a href="benifit.html">Benefits</a>
+                <a href="ourstory.html" class="active">Our Story</a>
+                <li><a href="contact.html">Contact</a></li>
+            </div>
+        </div>
+    </nav>
+    </header>
+
+    <main class="py-24 px-6 min-h-[70vh]">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl md:text-6xl font-bold text-center mb-4 text-primary-dark">Get In Touch <i class="far fa-envelope text-accent-gold"></i></h2>
+            <p class="text-center text-xl text-gray-400 mb-12">We're here to answer your questions about Shilajit, orders, and sourcing.</p>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-white p-8 rounded-xl shadow-2xl border border-primary-dark/10">
+                <div>
+                    <h3 class="text-3xl font-bold mb-6 text-primary-dark">Send Us a Message</h3>
+                    <form action="#" method="POST" class="space-y-6">
+                        <input type="text" placeholder="Your Name" class="w-full contact-input" required>
+                        <input type="email" placeholder="Your Email" class="w-full contact-input" required>
+                        <input type="tel" placeholder="Phone Number (Optional)" class="w-full contact-input">
+                        <textarea placeholder="Your Message" rows="5" class="w-full contact-input" required></textarea>
+                        <button type="submit" class="w-full py-4 btn-primary rounded-xl font-bold text-lg">
+                            Submit Inquiry
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="space-y-8 p-6 bg-bg-cream rounded-lg border border-primary-dark/10">
+                    <h3 class="text-3xl font-bold mb-6 text-primary-dark">Direct Information</h3>
+                    
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-whatsapp text-4xl text-primary-green flex-shrink-0 mt-1"></i>
+                        <div>
+                            <p class="font-semibold text-primary-dark">WhatsApp Support</p>
+                            <a href="https://wa.me/919999999999" class="text-lg text-accent-gold hover:text-primary-dark transition">+91 99999 99999</a>
+                            <p class="text-sm text-gray-400">Fastest response time.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-envelope text-4xl text-primary-green flex-shrink-0 mt-1"></i>
+                        <div>
+                            <p class="font-semibold text-primary-dark">Email Support</p>
+                            <a href="mailto:support@uturnpower.com" class="text-lg text-accent-gold hover:text-primary-dark transition">support@uturnpower.com</a>
+                            <p class="text-sm text-gray-400">General inquiries & order help.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-map-marker-alt text-4xl text-primary-green flex-shrink-0 mt-1"></i>
+                        <div>
+                            <p class="font-semibold text-primary-dark">Corporate Office</p>
+                            <p class="text-lg text-gray-500">New Delhi, India (Operations)</p>
+                            <p class="text-sm text-gray-400">Sourcing is exclusively Himalayan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <h4>JOIN THE JOURNEY<br>TO WELLNESS.</h4>
+                    <div class="newsletter-input">
+                        <input type="email" placeholder="Enter your address">
+                        <button>Sign Up</button>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h5>BRAND</h5>
+                    <ul>
+                        <li><a href="ourstory.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="benifit.html">Benefits</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>SHOP</h5>
+                    <ul>
+                        <li><a href="#">Shilajit pure</a></li>
+                        <li><a href="#">Shilajit gold</a></li>
+                        <li><a href="#">Teen patti Kesar</a></li>
+                        <li><a href="#">Ek patti kesar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>TRUST</h5>
+                    <ul>
+                        <li><a href="#">Lab Reports (PDF)</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- <footer class="bg-primary-dark py-12 px-6 border-t border-accent-gold/10">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
+            <div>
+                <h3 class="text-xl font-bold mb-4 text-text-light">UturnPower</h3>
+                <p class="text-gray-400">Empowering lives with Himalayan purity since 2020.</p>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-4 text-text-light">Products</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><a href="product.html" class="hover:text-accent-gold">Resin</a></li>
+                    <li><a href="product.html" class="hover:text-accent-gold">Capsules</a></li>
+                    <li><a href="product.html" class="hover:text-accent-gold">Bundles</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-4 text-text-light">Support</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-accent-gold">Guarantee</a></li>
+                    <li><a href="#" class="hover:text-accent-gold">Shipping</a></li>
+                    <li><a href="contact.html" class="hover:text-accent-gold">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-4 text-text-light">Connect</h4>
+                <div class="flex justify-center md:justify-start gap-4 text-2xl text-accent-gold">
+                    <a href="#"><i class="fab fa-instagram hover:text-accent-gold/80"></i></a>
+                    <a href="#"><i class="fab fa-facebook hover:text-blue-400"></i></a>
+                    <a href="#"><i class="fab fa-twitter hover:text-blue-500"></i></a>
+                </div>
+                <p class="text-gray-400 text-sm mt-4">support@uturnpower.com</p>
+            </div>
+        </div>
+        <div class="border-t border-accent-gold/10 mt-8 pt-8 text-center text-gray-400 text-sm">
+            &copy; 2025 UturnPower. All rights reserved. | Ethical Sourcing Guaranteed
+        </div>
+    </footer> -->
+
+    <a href="https://wa.me/919999999999" class="fixed bottom-6 right-6 bg-primary-green w-14 h-14 rounded-full flex items-center justify-center shadow-xl z-50 hover:bg-primary-green/90 transition text-text-light">
+        <i class="fab fa-whatsapp text-xl"></i>
+    </a>
+
+</body>
+</html>

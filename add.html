@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title id="page-title">UturnPower - Pure Himalayan Shilajit</title>
+  <meta name="description" content="75%+ Fulvic Acid | KSM-66 Ashwagandha | USA Lab Tested | Boosts Stamina & Testosterone"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+  <style>
+    :root {
+      --gold: #d4af37; --gold2: #f5d28c; --dark: #1a0f0b; --red: #e74c3c; --purple: #6b46c1;
+      --cream: #fdf9f5; --text: #2d1b0f; --gray: #555; --light: #f8f8f8; --bg-cream: #f9f7f2;
+      --wa-green: #25d366;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Inter',sans-serif; background:#fff; color:var(--text); line-height:1.6; overflow-x:hidden; }
+    img { max-width:100%; display:block; }
+    .container { max-width:1320px; margin:0 auto; padding:0 20px; }
+
+    /* NAVBAR */
+    nav { position:fixed; top:0; left:0; right:0; z-index:9999; background:rgba(26,15,11,0.95); padding:20px 0; border-bottom:2px solid var(--gold); box-shadow:0 8px 30px rgba(0,0,0,0.25); backdrop-filter:blur(10px); }
+    .nav-container { display:flex; justify-content:space-between; align-items:center; max-width:1320px; margin:0 auto; padding:0 20px; }
+    .logo { display:flex; align-items:center; gap:10px; color:var(--gold); font-weight:900; font-size:1.55rem; background:linear-gradient(90deg,var(--gold),var(--gold2)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .logo-img { height:44px; border-radius:8px; }
+    .nav-links { display:flex; gap:34px; list-style:none; }
+    .nav-links a { color:white; text-decoration:none; font-size:0.9rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; position:relative; }
+    .nav-links a:hover { color:var(--gold); }
+    .nav-links a::after { content:''; position:absolute; width:0; height:2px; bottom:-5px; left:50%; background:var(--gold); transition:0.3s; transform:translateX(-50%); }
+    .nav-links a:hover::after { width:100%; }
+
+    .body-content { padding-top:90px; }
+
+    /* HERO */
+    .hero { background:linear-gradient(135deg,#1e0f0a,#0f0a08); color:white; text-align:center; padding:130px 20px 70px; position:relative; overflow:hidden; }
+    .hero::before { content:''; position:absolute; inset:0; background:url('https://images.unsplash.com/photo-1585202900225-6d3ac20a6960?w=1400&q=80') center/cover no-repeat; opacity:0.15; }
+    .hero h1 { font-family:'Playfair Display',serif; font-size:3.8rem; font-weight:900; margin-bottom:12px; }
+    .hero .tag { font-size:1.3rem; color:var(--gold); font-weight:600; }
+    .hero .promise { font-size:1.8rem; margin:20px 0; color:var(--gold); font-weight:700; }
+
+    /* MAIN GRID */
+    .main-grid { display:grid; grid-template-columns:580px 1fr; gap:40px; margin-top:-60px; position:relative; z-index:2; }
+    .gallery { position:relative; }
+    .badge { position:absolute; top:-18px; left:-18px; background:var(--purple); color:white; width:105px; height:105px; border-radius:50%; border:6px solid white; display:flex; flex-direction:column; align-items:center; justify-content:center; font-size:2.2rem; font-weight:900; box-shadow:0 15px 40px rgba(107,70,193,0.5); }
+    .badge small { font-size:0.7rem; letter-spacing:1.2px; margin-top:3px; }
+    .main-img { border-radius:20px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.35); }
+    .trust-badges { display:flex; gap:16px; justify-content:center; margin-top:18px; flex-wrap:wrap; }
+    .trust-badges img { height:52px; filter:grayscale(30%) brightness(1.1); }
+
+    /* CARD */
+    .card { background:white; border-radius:20px; padding:36px; box-shadow:0 25px 80px rgba(0,0,0,0.15); margin-top:30px; }
+    .tagline { background:var(--purple); color:white; padding:8px 20px; border-radius:50px; font-size:0.9rem; font-weight:800; display:inline-block; }
+    h1 { font-family:'Playfair Display',serif; font-size:2.6rem; line-height:1.2; margin:14px 0 10px; }
+    .highlight { color:var(--gold); }
+    .price { display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin:18px 0; }
+    .old { font-size:1.6rem; text-decoration:line-through; color:#999; }
+    .new { font-size:2.8rem; font-weight:900; color:var(--red); }
+    .save { background:var(--red); color:white; padding:8px 18px; border-radius:50px; font-weight:800; }
+    .tax { font-size:0.9rem; color:var(--gray); margin-bottom:16px; }
+
+    .actions { display:flex; gap:14px; margin:26px 0; flex-wrap:wrap; flex-direction:column; align-items:stretch; }
+    .qty { display:flex; border:2px solid #ddd; border-radius:12px; overflow:hidden; margin-bottom:16px; justify-content:center; }
+    .qty button { width:52px; height:52px; background:#f8f8f8; border:none; font-size:1.4rem; cursor:pointer; }
+    .qty input { width:80px; height:52px; text-align:center; font-weight:800; font-size:1.2rem; border-left:2px solid #eee; border-right:2px solid #eee; }
+
+    .whatsapp-btn { background:var(--wa-green); color:white; padding:18px 40px; border:none; border-radius:12px; font-size:1.3rem; font-weight:800; cursor:pointer; box-shadow:0 12px 30px rgba(37,211,102,0.4); transition:0.3s; text-align:center; text-decoration:none; display:flex; align-items:center; justify-content:center; gap:12px; }
+    .whatsapp-btn:hover { background:#128c7e; transform:translateY(-3px); }
+    .call-btn { background:#27ae60; margin-top:12px; }
+
+    .urgency { background:linear-gradient(135deg,#e74c3c,#c0392b); color:white; padding:14px; text-align:center; border-radius:12px; font-weight:800; margin:24px 0; animation:pulse 2.5s infinite; }
+    @keyframes pulse { 0%,100% { box-shadow:0 0 0 0 rgba(231,76,60,0.7); } 70% { box-shadow:0 0 0 12px rgba(231,76,60,0); } }
+
+    /* TABS SECTION */
+    .tabs-section { margin:90px auto; }
+    .tabs { background:white; border-radius:20px; padding:40px; box-shadow:0 25px 80px rgba(0,0,0,0.12); }
+    .tab-nav { display:flex; gap:12px; flex-wrap:wrap; border-bottom:2px solid #eee; padding-bottom:16px; margin-bottom:30px; justify-content:center; }
+    .tab-btn { background:none; border:none; padding:12px 20px; font-weight:700; color:var(--gray); cursor:pointer; border-radius:10px; transition:0.3s; font-size:1rem; }
+    .tab-btn.active { background:var(--gold); color:#000; font-weight:800; }
+    .tab-content { display:none; padding-top:10px; }
+    .tab-content.active { display:block; animation:fadeIn 0.5s; }
+    @keyframes fadeIn { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+
+    .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:20px; }
+    .benefit-item { display:flex; align-items:center; gap:14px; padding:14px; background:var(--light); border-radius:12px; }
+    .benefit-item i { font-size:1.8rem; color:var(--gold); }
+
+    table { width:100%; border-collapse:collapse; margin:20px 0; background:white; border-radius:14px; overflow:hidden; box-shadow:0 12px 40px rgba(0,0,0,0.1); }
+    th, td { padding:16px; text-align:left; border-bottom:1px solid #eee; }
+    th { background:var(--gold); color:#000; font-weight:800; }
+
+    .accordion .acc-item { border-bottom:1px solid #eee; padding:16px 0; }
+    .acc-head { cursor:pointer; display:flex; justify-content:space-between; align-items:center; font-weight:700; font-size:1.1rem; }
+    .acc-body { padding:12px 0 0; display:none; color:#444; }
+    .acc-body.open { display:block; }
+
+    .review-item { background:#f9f9f9; padding:18px; border-radius:14px; margin-top:16px; }
+    .stars { color:var(--gold); font-size:1.3rem; letter-spacing:4px; }
+
+    .comparison, .why { margin-top:50px; }
+    .comp-table { width:100%; border-collapse:separate; border-spacing:0 14px; margin-bottom:50px; }
+    .comp-table th { background:var(--gold); padding:20px; font-size:1.1rem; }
+    .comp-table td { background:white; padding:20px; text-align:center; font-weight:600; box-shadow:0 10px 30px rgba(0,0,0,0.08); }
+    .comp-table td:first-child { text-align:left; border-radius:12px 0 0 12px; }
+    .comp-table td:last-child { border-radius:0 12px 12px 0; }
+
+    .why-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; }
+    .why-card { background:white; padding:32px 20px; border-radius:18px; text-align:center; box-shadow:0 15px 40px rgba(0,0,0,0.1); transition:transform 0.3s; }
+    .why-card:hover { transform:translateY(-10px); }
+    .why-card i { font-size:3rem; color:var(--gold); margin-bottom:14px; }
+
+    .sticky-bar { display:none; position:fixed; left:12px; right:12px; bottom:12px; background:white; padding:16px; border-radius:16px; align-items:center; justify-content:space-between; box-shadow:0 15px 40px rgba(0,0,0,0.25); z-index:998; }
+    .sticky-cta { background:var(--wa-green); color:white; padding:14px 30px; border:none; border-radius:12px; font-weight:800; font-size:1.1rem; cursor:pointer; display:flex; align-items:center; gap:8px; text-decoration:none; }
+
+    .wa-float { position:fixed; right:20px; bottom:20px; background:var(--wa-green); color:white; width:64px; height:64px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:2.8rem; z-index:999; box-shadow:0 10px 30px rgba(0,0,0,0.3); animation:float 3s ease-in-out infinite; cursor:pointer; }
+    @keyframes float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-12px); } }
+
+    footer { background:#1a110d; color:#ccc; padding:80px 0 40px; margin-top:100px; }
+    .footer-grid { display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:40px; max-width:1200px; margin:0 auto 60px; padding:0 20px; }
+    .footer-brand h4 { color:white; margin-bottom:20px; font-family:'Playfair Display',serif; white-space:pre-line; }
+    .newsletter-input { background:white; border-radius:30px; display:flex; padding:5px; margin-top:15px; max-width:300px; }
+    .newsletter-input input { border:none; padding:10px 15px; flex:1; outline:none; }
+    .newsletter-input button { background:#3e4a36; color:white; border:none; padding:8px 20px; border-radius:20px; cursor:pointer; font-weight:600; }
+
+    @media (max-width:1024px) { .main-grid { grid-template-columns:1fr; margin-top:-30px; } .card { margin-top:0; } .grid-2 { grid-template-columns:1fr; } }
+    @media (max-width:768px) { .nav-links { display:none; } .sticky-bar { display:flex; } .actions { flex-direction:column; } .tab-nav { justify-content:center; } .footer-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="container nav-container">
+      <div class="logo">
+        <img src="images/logo.png" alt="UturnPower" class="logo-img"> UturnPower
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Shop</a></li>
+        <li><a href="benifit.html">Benefits</a></li>
+        <li><a href="ourstory.html">Benefits</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="body-content">
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1 id="hero-title">THE GREAT SHILAJIT</h1>
+      <div class="tag" id="hero-tag">Pure Himalayan Resin + KSM-66® Ashwagandha</div>
+      <div class="promise">75%+ Fulvic Acid • 85+ Minerals • Clinically Proven</div>
+    </section>
+
+    <!-- MAIN PRODUCT GRID -->
+    <div class="container" style="margin-top:-50px;">
+      <div class="main-grid">
+        <div class="gallery">
+          <div class="badge" id="badge">#1<small>BEST SELLER</small></div>
+          <div class="main-img">
+            <img id="product-img" src="images/kesar.png" alt="Product"/>
+          </div>
+          <div class="trust-badges">
+            <img src="https://img.icons8.com/color/96/certificate.png" alt="Certified"/>
+            <img src="https://img.icons8.com/color/96/test-tube.png" alt="Lab Tested"/>
+            <img src="https://img.icons8.com/color/96/shield.png" alt="Pure"/>
+            <img src="https://img.icons8.com/color/96/leaf.png" alt="Natural"/>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="tagline">STRENGTH • STAMINA • VITALITY</div>
+          <h1 id="product-name">Pure Resin Elixir<br><span class="highlight">Himalayan Shilajit</span></h1>
+
+          <div class="price">
+            <div class="old" id="old-price">M.R.P. ₹6,499</div>
+            <div class="new" id="new-price">₹3,999</div>
+            <div class="save" id="save-badge">SAVE ₹2,500</div>
+          </div>
+          <div class="tax">Inclusive of all taxes • Free Delivery • COD Available</div>
+
+          <!-- WHATSAPP & CALL ORDER ONLY -->
+          <div class="actions">
+            <div class="qty">
+              <button type="button">-</button>
+              <input type="number" value="1" min="1" id="qty-input"/>
+              <button type="button">+</button>
+            </div>
+
+            <a href="javascript:void(0)" class="whatsapp-btn" onclick="orderOnWhatsApp()">
+              <i class="fab fa-whatsapp"></i> ORDER ON WHATSAPP
+            </a>
+
+            <a href="tel:+919999999999" class="whatsapp-btn call-btn">
+              <i class="fas fa-phone-alt"></i> CALL TO ORDER
+            </a>
+          </div>
+
+          <div class="urgency" id="urgency-text">Limited Time Offer!</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FULL TABS + COMPARISON + WHY -->
+    <div class="container tabs-section">
+      <div class="tabs">
+        <div class="tab-nav" role="tablist">
+          <button class="tab-btn active" data-tab="desc">Description</button>
+          <button class="tab-btn" data-tab="benefits">Benefits</button>
+          <button class="tab-btn" data-tab="ingredients">Ingredients</button>
+          <button class="tab-btn" data-tab="lab">Lab Test</button>
+          <button class="tab-btn" data-tab="faqs">FAQs</button>
+          <button class="tab-btn" data-tab="reviews">Reviews</button>
+        </div>
+
+        <!-- DESCRIPTION -->
+        <div class="tab-content active" id="desc">
+          <div class="grid-2">
+            <div>
+              <h3>Short Description</h3>
+              <p style="color:#444;margin-top:8px">
+                A concentrated, fulvic-rich resin bolstered with clinically studied KSM-66® Ashwagandha to support vitality, endurance and recovery. Hand-harvested from 16,000+ ft and minimally processed to retain maximum potency.
+              </p>
+              <h4 style="margin-top:16px">How it helps</h4>
+              <ul style="margin-top:8px;color:#444">
+                <li>Supports natural energy production</li>
+                <li>Enhances post-workout recovery</li>
+                <li>Supports healthy testosterone balance in men</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Usage</h4>
+              <p style="color:#444">Take a pea-sized amount (200–300 mg) dissolved in warm milk or water once daily. Best taken in the morning.</p>
+              <h4 style="margin-top:16px">Safety</h4>
+              <p style="color:#444">Not for pregnant/nursing women. Consult doctor if on medication.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BENEFITS -->
+        <div class="tab-content" id="benefits">
+          <h3>Key Benefits</h3>
+          <div style="margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+            <div class="benefit-item"><i class="fas fa-bolt"></i> Explosive Energy <div style="color:#666;font-size:0.95rem">All-day natural stamina</div></div>
+            <div class="benefit-item"><i class="fas fa-brain"></i> Improved Focus <div style="color:#666;font-size:0.95rem">Mental clarity & sharpness</div></div>
+            <div class="benefit-item"><i class="fas fa-dumbbell"></i> Muscle Recovery <div style="color:#666;font-size:0.95rem">Faster repair post-workout</div></div>
+            <div class="benefit-item"><i class="fas fa-male"></i> Testosterone Support <div style="color:#666;font-size:0.95rem">Healthy hormone balance</div></div>
+            <div class="benefit-item"><i class="fas fa-shield-alt"></i> Detox & Immunity <div style="color:#666;font-size:0.95rem">Natural cleansing</div></div>
+            <div class="benefit-item"><i class="fas fa-leaf"></i> 100% Pure <div style="color:#666;font-size:0.95rem">No fillers or additives</div></div>
+          </div>
+        </div>
+
+        <!-- INGREDIENTS -->
+        <div class="tab-content" id="ingredients">
+          <h3>Ingredients & Nutritional Info</h3>
+          <table>
+            <thead><tr><th>Ingredient</th><th>Amount / Note</th></tr></thead>
+            <tbody>
+              <tr><td>Shilajit Resin (Himalayan)</td><td>Pure Resin — Fulvic Acid 75%+</td></tr>
+              <tr><td>Ashwagandha</td><td>KSM-66® Root Extract (Clinically Studied)</td></tr>
+              <tr><td>Natural Minerals</td><td>85+ Trace Minerals</td></tr>
+              <tr><td>Additives</td><td>Zero fillers or preservatives</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- LAB TEST -->
+        <div class="tab-content" id="lab">
+          <h3>Third-Party Lab Test (USA)</h3>
+          <p style="color:#444;margin:16px 0">Every batch tested for purity, heavy metals & potency.</p>
+          <img src="images/report.png" alt="Lab Report" style="border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,0.15);max-width:100%"/>
+          <ul style="margin-top:20px;color:#444;font-size:1rem">
+            <li>Fulvic Acid: <strong>75%+</strong></li>
+            <li>Heavy Metals: <strong>Below detectable limits</strong></li>
+            <li>Microbial: <strong>Negative</strong></li>
+          </ul>
+        </div>
+
+        <!-- FAQs -->
+        <div class="tab-content" id="faqs">
+          <h3>Frequently Asked Questions</h3>
+          <div class="accordion" style="margin-top:20px">
+            <div class="acc-item">
+              <div class="acc-head">How much should I take?<span style="margin-left:auto;font-size:1.4rem">+</span></div>
+              <div class="acc-body">Pea-sized amount (200–300 mg) once daily in warm milk/water.</div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-head">Is it safe?<span style="margin-left:auto;font-size:1.4rem">+</span></div>
+              <div class="acc-body">Yes for most adults. Avoid if pregnant or on medication without doctor advice.</div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-head">When will I see results?<span style="margin-left:auto;font-size:1.4rem">+</span></div>
+              <div class="acc-body">Most users feel energy boost in 7–14 days. Full benefits in 30–60 days.</div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-head">Can women use it?<span style="margin-left:auto;font-size:1.4rem">+</span></div>
+              <div class="acc-body">Yes, but not recommended during pregnancy or breastfeeding.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- REVIEWS -->
+        <div class="tab-content" id="reviews">
+          <h3>Customer Reviews</h3>
+          <div style="display:flex;align-items:center;gap:30px;margin:20px 0">
+            <div style="font-size:42px;font-weight:900">4.8 <span style="font-size:18px;color:#666">/ 5</span></div>
+            <div><div class="stars">★★★★★</div><div style="color:#666;margin-top:6px">Based on 3,247 verified buyers</div></div>
+          </div>
+          <div class="review-item"><strong>Vikram Singh</strong> — 5 stars<br><p>Energy badh gayi hai, gym mein performance double ho gaya. Best investment!</p></div>
+          <div class="review-item"><strong>Rahul Mehta</strong> — 5 stars<br><p>15 din mein farak dikh raha hai. Packaging aur quality top class.</p></div>
+        </div>
+      </div>
+
+      <!-- COMPARISON TABLE -->
+      <div class="comparison">
+        <h3 style="text-align:center;font-size:2rem;margin-bottom:30px">Why UturnPower Beats Everyone</h3>
+        <table class="comp-table">
+          <tr><th>Feature</th><th>UturnPower</th><th>Others</th></tr>
+          <tr><td>Fulvic Acid</td><td><strong>75%+</strong></td><td>20-40%</td></tr>
+          <tr><td>Lab Tested</td><td>USA Lab</td><td>Rarely</td></tr>
+          <tr><td>Ashwagandha</td><td>KSM-66®</td><td>No</td></tr>
+          <tr><td>Minerals</td><td>85+</td><td>Less</td></tr>
+          <tr><td>Purity</td><td>100% Resin</td><td>Often Mixed</td></tr>
+        </table>
+      </div>
+
+      <!-- WHY CHOOSE US -->
+      <div class="why">
+        <div class="why-grid">
+          <div class="why-card"><i class="fas fa-vial"></i> Lab Tested<br><small>USA COA</small></div>
+          <div class="why-card"><i class="fas fa-gem"></i> Pure Resin<br><small>No fillers</small></div>
+          <div class="why-card"><i class="fas fa-certificate"></i> KSM-66® Blend<br><small>Clinically proven</small></div>
+          <div class="why-card"><i class="fas fa-truck"></i> Fast Delivery<br><small>Across India</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STICKY MOBILE BAR -->
+    <div class="sticky-bar">
+      <div>
+        <div style="font-size:13px;color:#666" id="sticky-name">Pure Resin Elixir</div>
+        <div style="font-size:20px;font-weight:900;color:var(--red)" id="sticky-price">₹3,999</div>
+      </div>
+      <a href="javascript:void(0)" onclick="orderOnWhatsApp()" class="sticky-cta">
+        <i class="fab fa-whatsapp"></i> ORDER NOW
+      </a>
+    </div>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <div class="wa-float" onclick="orderOnWhatsApp()">
+      <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-grid container">
+        <div class="footer-col footer-brand">
+          <h4>JOIN THE JOURNEY<br>TO WELLNESS.</h4>
+          <div class="newsletter-input"><input type="email" placeholder="Enter your address"/><button>Sign Up</button></div>
+        </div>
+        <div class="footer-col"><h5>BRAND</h5><ul><li><a href="ourstory.html">Our Story</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+        <div class="footer-col"><h5>SHOP</h5><ul><li><a href="#">Shilajit pure</a></li><li><a href="#">Shilajit gold</a></li></ul></div>
+        <div class="footer-col"><h5>TRUST</h5><ul><li><a href="#">Lab Reports</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MAIN SCRIPT -->
+  <script>
+    // ←←← YOUR WHATSAPP NUMBER HERE (only change this one line) ←←←
+    const WHATSAPP_NUMBER = "919305563079";   // ← Change this to your real number
+
+    const products = {
+      "resin-elixir": { title: "Pure Resin Elixir | UturnPower", name: "Pure Resin Elixir", tag: "30g Jar • 60+ Day Supply", price: 3999, oldPrice: 6499, save: "SAVE ₹2,500", image: "images/pure.png", badge: "SIGNATURE", urgency: "Most Popular Choice!", stickyName: "Pure Resin Elixir" },
+      "ultimate-vault": { title: "Ultimate Resin Vault | UturnPower", name: "Ultimate Resin Vault", tag: "100g + 30g Free • Free Golden Spoon", price: 9999, oldPrice: 19999, save: "BEST VALUE – SAVE ₹10,000", image: "images/gold.png", badge: "BEST VALUE", urgency: "Only Few Left Today!", stickyName: "Ultimate Resin Vault" },
+      "capsules": { title: "Vitality Capsules | UturnPower", name: "Vitality Capsules", tag: "90 Capsules • 500mg Pure Extract", price: 2499, oldPrice: 3999, save: "SAVE ₹1,500", image: "images/kesar.png", badge: "EASY DOSE", urgency: "Perfect for Beginners!", stickyName: "Vitality Capsules" }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id') || 'resin-elixir';
+    const p = products[id] || products["resin-elixir"];
+
+    document.title = p.title;
+    document.getElementById("hero-title").textContent = p.name.toUpperCase();
+    document.getElementById("hero-tag").textContent = p.tag;
+    document.getElementById("product-name").innerHTML = p.name + '<br><span class="highlight">Himalayan Shilajit</span>';
+    document.getElementById("old-price").textContent = "M.R.P. ₹" + p.oldPrice.toLocaleString('en-IN');
+    document.getElementById("new-price").textContent = "₹" + p.price.toLocaleString('en-IN');
+    document.getElementById("save-badge").textContent = p.save;
+    document.getElementById("product-img").src = p.image;
+    document.getElementById("badge").innerHTML = p.badge + "<small>BEST CHOICE</small>";
+    document.getElementById("urgency-text").textContent = p.urgency;
+    document.getElementById("sticky-name").textContent = p.stickyName;
+    document.getElementById("sticky-price").textContent = "₹" + p.price.toLocaleString('en-IN');
+
+    function orderOnWhatsApp() {
+      const qty = document.getElementById('qty-input').value || 1;
+      const productName = document.getElementById('product-name').innerText.split('\n')[0].trim();
+      const price = document.getElementById('new-price').textContent;
+      const total = (p.price * qty).toLocaleString('en-IN');
+
+     const message = `Hi UturnPower 
+
+Order:
+${productName} × ${qty}
+Total: ₹${total}
+
+Please send payment link to confirm.
+
+Thank you`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank');
+    }
+
+    // Quantity buttons
+    document.querySelectorAll('.qty button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const input = btn.parentNode.querySelector('input');
+        let val = parseInt(input.value) || 1;
+        if (btn.textContent === '-') val = Math.max(1, val - 1);
+        else val++;
+        input.value = val;
+      });
+    });
+
+    // Tabs
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Accordion
+    document.querySelectorAll('.acc-head').forEach(head => {
+      head.addEventListener('click', () => {
+        const body = head.nextElementSibling;
+        body.classList.toggle('open');
+        head.querySelector('span').textContent = body.classList.contains('open') ? '−' : '+';
+      });
+    });
+  </script>
+</body>
+</html>
